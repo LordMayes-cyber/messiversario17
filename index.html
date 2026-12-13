@@ -44,7 +44,7 @@
     .title p{margin:0;color:var(--muted)}
 
     /* Tira de película */
-    .film{position:relative;padding:26px 0;background:#050404;border-block:2px solid #222}
+    .film{position:relative;padding:26px 0;overflow:hidden;background:#050404;border-block:2px solid #222}
     .film::before,.film::after{content:"";position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,transparent 0 10px,#e9e1d0 10px 22px,transparent 22px 34px);opacity:.85}
     .film::before{top:6px}.film::after{bottom:6px}
     .reel{display:flex;gap:14px;width:max-content;animation:roll 40s linear infinite}
